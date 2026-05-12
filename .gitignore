@@ -1,7 +1,28 @@
 .DS_Store
+
+# Python cache
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+
+# Local environments
 .venv/
 .venv_libs/
+venv/
+env/
+
+# Local datasets and raw source files
 data/
-raw/SMAP.csv
+raw/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.pkl
+*.npy
+*.npz
+
+# OS / editor artifacts
+.idea/
+.vscode/
